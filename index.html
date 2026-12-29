@@ -4,395 +4,315 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AVON Café | A Taste of Elegance</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<title>AVON Café | Order Online</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --red: #762b32;
-  --green: #183c30;
-  --gold: #c9a45c;
-  --cream: #f8f1e5;
-  --dark: #18231c;
+  --red:#762b32;
+  --green:#183c30;
+  --gold:#c9a45c;
+  --cream:#f8f1e5;
+  --dark:#18231c;
 }
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html { scroll-behavior: smooth; }
-
-body {
-  background: var(--cream);
-  color: var(--dark);
-  font-family: 'Poppins', sans-serif;
-}
-
-nav {
-  background: var(--green);
-  color: var(--cream);
-  padding: 20px 7%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 15px;
-}
-
-.logo {
-  font-family: 'Playfair Display', serif;
-  font-size: 30px;
-  letter-spacing: 5px;
-  color: var(--gold);
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 20px;
-  font-size: 12px;
-  letter-spacing: 1px;
-}
-
-.hero {
-  min-height: 580px;
-  background:
-    linear-gradient(90deg, rgba(15,35,27,.88), rgba(15,35,27,.28)),
-    url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1600');
-  background-size: cover;
-  background-position: center;
-  display: flex;
-  align-items: center;
-  padding: 70px 9%;
-  color: white;
-}
-
-.hero-content {
-  max-width: 600px;
-  animation: appear 1.3s ease;
-}
-
-.eyebrow {
-  color: var(--gold);
-  letter-spacing: 5px;
-  font-size: 12px;
-  margin-bottom: 20px;
-}
-
-.hero h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(48px, 8vw, 82px);
-  line-height: 1.08;
-  margin-bottom: 20px;
-}
-
-.hero p {
-  font-size: 14px;
-  line-height: 2;
-  margin-bottom: 30px;
-}
-
-.btn {
-  display: inline-block;
-  background: var(--gold);
-  color: var(--green);
-  padding: 14px 27px;
-  text-decoration: none;
-  font-size: 12px;
-  letter-spacing: 2px;
-  transition: .3s;
-}
-
-.btn:hover {
-  background: white;
-  transform: translateY(-4px);
-}
-
-section {
-  padding: 85px 8%;
-}
-
-.section-title {
-  text-align: center;
-  margin-bottom: 45px;
-}
-
-.section-title small {
-  color: var(--red);
-  letter-spacing: 4px;
-  font-size: 11px;
-}
-
-.section-title h2 {
-  font-family: 'Playfair Display', serif;
-  color: var(--green);
-  font-size: clamp(32px, 5vw, 45px);
-  margin-top: 10px;
-}
-
-.about {
-  text-align: center;
-  max-width: 750px;
-  margin: auto;
-  line-height: 2;
-  font-size: 14px;
-}
-
-.menu-section {
-  background: #eee5d5;
-}
-
-.menu-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 25px;
-}
-
-.menu-card {
-  background: #fffaf1;
-  overflow: hidden;
-  transition: .4s;
-  border-bottom: 3px solid var(--gold);
-}
-
-.menu-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 15px 35px #183c3020;
-}
-
-.menu-card img {
-  width: 100%;
-  height: 220px;
-  object-fit: cover;
-  display: block;
-}
-
-.menu-info {
-  padding: 20px;
-}
-
-.menu-info h3 {
-  font-family: 'Playfair Display', serif;
-  font-size: 21px;
-  color: var(--green);
-}
-
-.menu-info p {
-  font-size: 12px;
-  color: #777;
-  margin: 10px 0;
-  line-height: 1.7;
-}
-
-.price {
-  color: var(--red);
-  font-weight: 600;
-  font-size: 17px;
-}
-
-.gift {
-  background: var(--red);
-  color: white;
-  text-align: center;
-}
-
-.gift h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 40px;
-  color: var(--gold);
-  margin-bottom: 15px;
-}
-
-.gift p {
-  font-size: 13px;
-  line-height: 2;
-  margin-bottom: 25px;
-}
-
-.instagram {
-  text-align: center;
-  background: var(--cream);
-}
-
-.instagram p {
-  margin: 15px 0 25px;
-  font-size: 13px;
-}
-
-.contact {
-  background: var(--green);
-  color: white;
-  text-align: center;
-}
-
-.contact h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 40px;
-  color: var(--gold);
-  margin-bottom: 20px;
-}
-
-.contact p {
-  line-height: 2.3;
-  font-size: 13px;
-}
-
-footer {
-  background: #10271f;
-  color: #cbbd9f;
-  text-align: center;
-  padding: 25px;
-  font-size: 11px;
-  letter-spacing: 2px;
-}
-
-@keyframes appear {
-  from { opacity: 0; transform: translateY(25px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-@media(max-width:600px) {
-  nav { justify-content: center; text-align: center; }
-  nav a { margin: 0 7px; }
-  .hero { min-height: 490px; }
-  section { padding: 65px 6%; }
-}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--cream);color:var(--dark);font-family:Poppins,sans-serif}
+nav{background:var(--green);color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font:30px 'Playfair Display';letter-spacing:5px;color:var(--gold)}
+nav a{color:white;text-decoration:none;font-size:12px;margin-left:14px}
+.hero{min-height:390px;background:linear-gradient(90deg,#10271fe8,#10271f55),url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1500') center/cover;display:flex;align-items:center;padding:55px 8%;color:white}
+.hero h1{font:clamp(45px,8vw,75px) 'Playfair Display';max-width:650px}
+.hero p{margin:18px 0 25px;line-height:1.9;font-size:14px}
+.btn{background:var(--gold);color:var(--green);border:0;padding:13px 22px;text-decoration:none;font-weight:600;cursor:pointer;font-family:inherit}
+section{padding:65px 7%}
+.heading{text-align:center;margin-bottom:35px}
+.heading small{color:var(--red);letter-spacing:4px}
+.heading h2{font:clamp(30px,5vw,43px) 'Playfair Display';color:var(--green);margin-top:10px}
+.intro{text-align:center;max-width:650px;margin:auto;line-height:2;font-size:14px}
+.menu-section{background:#eee5d5}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.menu-card{background:#fffaf1;border-bottom:3px solid var(--gold);overflow:hidden}
+.menu-card img{width:100%;height:190px;object-fit:cover;display:block}
+.menu-info{padding:18px}
+.menu-info h3{font:22px 'Playfair Display';color:var(--green)}
+.menu-info p{font-size:12px;color:#777;line-height:1.7;margin:8px 0}
+.price{color:var(--red);font-weight:600;font-size:17px}
+.add-btn{width:100%;margin-top:13px;background:var(--green);color:white;border:0;padding:11px;cursor:pointer;font-family:inherit}
+.add-btn:hover{background:var(--red)}
+.cart-section{background:var(--cream)}
+.cart-box{max-width:650px;margin:auto;background:#fffaf1;padding:25px;border:1px solid #e2d4b9}
+.cart-row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #e5dccd;font-size:13px}
+.qty button{padding:3px 9px;margin:0 4px;border:0;background:var(--green);color:white;cursor:pointer}
+.total{display:flex;justify-content:space-between;margin:22px 0;font-weight:600;font-size:19px;color:var(--red)}
+.field{width:100%;padding:13px;margin:8px 0 14px;border:1px solid #d4c8b4;background:white;font:14px Poppins}
+.checkout{width:100%;padding:15px;background:var(--red);color:white;border:0;cursor:pointer;font:600 13px Poppins;letter-spacing:1px}
+.checkout:disabled{opacity:.5;cursor:not-allowed}
+#message{text-align:center;margin-top:15px;font-size:13px;line-height:1.7}
+.gift{background:var(--red);color:white;text-align:center}
+.gift h2,.contact h2{font:38px 'Playfair Display';color:var(--gold);margin-bottom:15px}
+.gift p{font-size:13px;line-height:2}
+.contact{background:var(--green);color:white;text-align:center}
+.contact p{font-size:13px;line-height:2.3}
+footer{background:#10271f;color:#cbbd9f;text-align:center;padding:24px;font-size:11px;letter-spacing:2px}
+@media(max-width:600px){nav{justify-content:center}nav a{margin:0 6px}.hero{min-height:360px}section{padding:50px 5%}}
 </style>
 </head>
 
 <body>
-
 <nav>
   <div class="logo">AVON</div>
   <div>
     <a href="#home">HOME</a>
-    <a href="#about">ABOUT</a>
     <a href="#menu">MENU</a>
+    <a href="#cart">MY CART</a>
     <a href="#contact">CONTACT</a>
   </div>
 </nav>
 
 <header class="hero" id="home">
-  <div class="hero-content">
-    <div class="eyebrow">WELCOME TO AVON CAFÉ</div>
+  <div>
+    <div style="color:#c9a45c;letter-spacing:4px;font-size:12px">WELCOME TO AVON CAFÉ</div>
     <h1>A Little Taste of Luxury.</h1>
-    <p>
-      Beautiful moments, handcrafted flavours and unforgettable
-      experiences. Discover your favourite corner of happiness.
-    </p>
-    <a href="#menu" class="btn">EXPLORE OUR MENU</a>
+    <p>Handcrafted flavours, beautiful moments and unforgettable experiences.</p>
+    <a href="#menu" class="btn">EXPLORE MENU</a>
   </div>
 </header>
 
-<section id="about">
-  <div class="section-title">
+<section>
+  <div class="heading">
     <small>OUR STORY</small>
     <h2>More Than Just Coffee</h2>
   </div>
-  <p class="about">
-    Welcome to AVON Café, where every cup tells a story.
-    Experience delicious flavours, beautiful surroundings
-    and moments worth remembering.
-  </p>
+  <p class="intro">Welcome to AVON Café, where every cup tells a story. Discover delicious flavours and moments worth remembering.</p>
 </section>
 
 <section class="menu-section" id="menu">
-  <div class="section-title">
+  <div class="heading">
     <small>MADE WITH LOVE</small>
     <h2>Our Signature Menu</h2>
+    <p style="font-size:12px;margin-top:12px">Choose your favourites and add them to your cart.</p>
+  </div>
+  <div id="menuGrid" class="menu-grid">
+    <p>Loading our delicious menu...</p>
+  </div>
+  <p id="menuMessage" style="text-align:center;margin-top:20px;font-size:13px"></p>
+</section>
+
+<section class="cart-section" id="cart">
+  <div class="heading">
+    <small>YOUR SELECTION</small>
+    <h2>Your Shopping Cart</h2>
   </div>
 
-  <div class="menu-grid">
-
-    <div class="menu-card">
-      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600" alt="Cappuccino">
-      <div class="menu-info">
-        <h3>Cappuccino</h3>
-        <p>Rich espresso with smooth, creamy milk foam.</p>
-        <div class="price">₹149</div>
-      </div>
+  <div class="cart-box">
+    <div id="cartItems">
+      <p style="font-size:13px">Your cart is empty. Add something delicious!</p>
     </div>
 
-    <div class="menu-card">
-      <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600" alt="Iced coffee">
-      <div class="menu-info">
-        <h3>Iced Coffee</h3>
-        <p>Refreshing chilled coffee with a creamy finish.</p>
-        <div class="price">₹169</div>
-      </div>
+    <div class="total">
+      <span>Total</span>
+      <span id="cartTotal">₹0</span>
     </div>
 
-    <div class="menu-card">
-      <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="Chocolate cake">
-      <div class="menu-info">
-        <h3>Chocolate Cake</h3>
-        <p>Rich chocolate layers with a delicious finish.</p>
-        <div class="price">₹199</div>
-      </div>
-    </div>
+    <label for="tableNumber">Table number *</label>
+    <input class="field" id="tableNumber" placeholder="Enter your table number" maxlength="20">
 
-    <div class="menu-card">
-      <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600" alt="Croissant">
-      <div class="menu-info">
-        <h3>Butter Croissant</h3>
-        <p>Golden, flaky and freshly baked.</p>
-        <div class="price">₹129</div>
-      </div>
-    </div>
+    <label for="customerName">Your name (optional)</label>
+    <input class="field" id="customerName" placeholder="Enter your name" maxlength="80">
 
-    <div class="menu-card">
-      <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600" alt="Milkshake">
-      <div class="menu-info">
-        <h3>Chocolate Shake</h3>
-        <p>Thick, creamy and full of chocolate flavour.</p>
-        <div class="price">₹179</div>
-      </div>
-    </div>
-
-    <div class="menu-card">
-      <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600" alt="Donuts">
-      <div class="menu-info">
-        <h3>Classic Donuts</h3>
-        <p>Soft, sweet and made for happy moments.</p>
-        <div class="price">₹99</div>
-      </div>
-    </div>
-
+    <button class="checkout" id="checkoutBtn" onclick="placeOrder()">PLACE YOUR ORDER</button>
+    <div id="message" aria-live="polite"></div>
   </div>
 </section>
 
 <section class="gift">
   <h2>Give the Gift of AVON</h2>
   <p>Make someone's day special with an unforgettable café experience.</p>
-  <a href="#contact" class="btn">ENQUIRE ABOUT GIFT CARDS</a>
-</section>
-
-<section class="instagram">
-  <div class="section-title">
-    <small>FOLLOW OUR JOURNEY</small>
-    <h2>Find Us on Instagram</h2>
-  </div>
-  <p>Discover our latest creations, café moments and special offers.</p>
-  <a class="btn" href="https://www.instagram.com/YOUR_INSTAGRAM/" target="_blank">
-    FOLLOW @AVON
-  </a>
 </section>
 
 <section class="contact" id="contact">
   <h2>Visit AVON Café</h2>
-  <p>
-    Come in, relax and make yourself at home.<br>
-    Location: YOUR CAFE ADDRESS<br>
-    Phone: YOUR PHONE NUMBER<br>
-    Instagram: @YOUR_INSTAGRAM
-  </p>
+  <p>Come in, relax and make yourself at home.<br>
+  Location: YOUR CAFE ADDRESS<br>
+  Phone: YOUR PHONE NUMBER<br>
+  Instagram: @YOUR_INSTAGRAM</p>
 </section>
 
-<footer>
-  AVON CAFÉ · MADE WITH LOVE · © 2026
-</footer>
+<footer>AVON CAFÉ · MADE WITH LOVE · © 2026</footer>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+
+<script>
+const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+let menu = [];
+let cart = {};
+
+function safeText(value) {
+  return String(value ?? "").replace(/[&<>"']/g, c => ({
+    "&":"&amp;", "<":"&lt;", ">":"&gt;",
+    '"':"&quot;", "'":"&#39;"
+  })[c]);
+}
+
+async function loadMenu() {
+  const grid = document.getElementById("menuGrid");
+  const message = document.getElementById("menuMessage");
+
+  const {data, error} = await db
+    .from("menu_items")
+    .select("id,name,description,price,image_url,category")
+    .eq("available", true)
+    .order("id");
+
+  if (error) {
+    grid.innerHTML = "";
+    message.textContent = "Unable to load the menu. Please try again later.";
+    console.error(error);
+    return;
+  }
+
+  menu = data || [];
+
+  if (!menu.length) {
+    grid.innerHTML = "<p>Our menu is being updated. Please visit again.</p>";
+    return;
+  }
+
+  grid.innerHTML = menu.map(item => `
+    <article class="menu-card">
+      <img src="${safeText(item.image_url || "")}"
+           alt="${safeText(item.name)}"
+           loading="lazy"
+           onerror="this.style.display='none'">
+      <div class="menu-info">
+        <small style="color:#9a7940">${safeText(item.category || "")}</small>
+        <h3>${safeText(item.name)}</h3>
+        <p>${safeText(item.description || "")}</p>
+        <div class="price">₹${Number(item.price).toFixed(2)}</div>
+        <button class="add-btn" onclick="addToCart(${Number(item.id)})">
+          ADD TO CART
+        </button>
+      </div>
+    </article>
+  `).join("");
+}
+
+function addToCart(id) {
+  const item = menu.find(p => p.id === id);
+  if (!item) return;
+
+  if (!cart[id]) cart[id] = {item, quantity:0};
+
+  if (cart[id].quantity >= 20) {
+    alert("Maximum 20 of each item per order.");
+    return;
+  }
+
+  cart[id].quantity++;
+  renderCart();
+}
+
+function changeQty(id, change) {
+  if (!cart[id]) return;
+  cart[id].quantity += change;
+  if (cart[id].quantity <= 0) delete cart[id];
+  renderCart();
+}
+
+function renderCart() {
+  const container = document.getElementById("cartItems");
+  const entries = Object.values(cart);
+
+  if (!entries.length) {
+    container.innerHTML = '<p style="font-size:13px">Your cart is empty. Add something delicious!</p>';
+    document.getElementById("cartTotal").textContent = "₹0";
+    return;
+  }
+
+  let total = 0;
+
+  container.innerHTML = entries.map(({item, quantity}) => {
+    total += Number(item.price) * quantity;
+
+    return `
+      <div class="cart-row">
+        <div>
+          <strong>${safeText(item.name)}</strong><br>
+          ₹${Number(item.price).toFixed(2)} × ${quantity}
+        </div>
+        <div class="qty">
+          <button onclick="changeQty(${item.id},-1)">−</button>
+          ${quantity}
+          <button onclick="changeQty(${item.id},1)">+</button>
+        </div>
+      </div>
+    `;
+  }).join("");
+
+  document.getElementById("cartTotal").textContent = "₹" + total.toFixed(2);
+}
+
+async function placeOrder() {
+  const entries = Object.values(cart);
+  const table = document.getElementById("tableNumber").value.trim();
+  const name = document.getElementById("customerName").value.trim();
+  const button = document.getElementById("checkoutBtn");
+  const message = document.getElementById("message");
+
+  if (!entries.length) {
+    message.textContent = "Please add items to your cart first.";
+    return;
+  }
+
+  if (!table) {
+    message.textContent = "Please enter your table number.";
+    document.getElementById("tableNumber").focus();
+    return;
+  }
+
+  button.disabled = true;
+  button.textContent = "SUBMITTING ORDER...";
+  message.textContent = "Please wait...";
+
+  const items = entries.map(({item, quantity}) => ({
+    menu_item_id: item.id,
+    quantity
+  }));
+
+  try {
+    const {data, error} = await db.rpc("place_order", {
+      p_table_number: table,
+      p_customer_name: name,
+      p_items: items
+    });
+
+    if (error) throw error;
+
+    if (!data || !data.success) {
+      throw new Error("Order could not be confirmed.");
+    }
+
+    message.innerHTML =
+      "Thank you! Your order has been received.<br>" +
+      "Order number: <strong>#" + safeText(data.order_id) + "</strong><br>" +
+      "Total: <strong>₹" + Number(data.total).toFixed(2) + "</strong>";
+
+    cart = {};
+    renderCart();
+    document.getElementById("tableNumber").value = "";
+    document.getElementById("customerName").value = "";
+
+  } catch (error) {
+    console.error(error);
+    message.textContent = "Order failed: " + (error.message || "Please try again.");
+  } finally {
+    button.disabled = false;
+    button.textContent = "PLACE YOUR ORDER";
+  }
+}
+
+loadMenu();
+</script>
 </body>
 </html>
