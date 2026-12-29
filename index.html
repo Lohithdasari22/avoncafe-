@@ -166,10 +166,11 @@ async function loadMenu() {
     .order("id");
 
   if (error) {
-    grid.innerHTML = "";
-    message.textContent = "Unable to load the menu. Please try again later.";
-    console.error(error);
-    return;
+  grid.innerHTML = "";
+  message.textContent = "Menu error: " + error.message +
+    " | Code: " + error.code;
+  console.error(error);
+  return;
   }
 
   menu = data || [];
